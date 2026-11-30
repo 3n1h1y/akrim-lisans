@@ -1,0 +1,15 @@
+{
+  "payload": {
+    "type": "revocation",
+    "seq": 1,
+    "issued_on": "2026-11-30 11:03",
+    "revoked": [
+      {
+        "license_id": "94B04295854B0EA7",
+        "product": "AKRIM_SC",
+        "date": "2026-11-30"
+      }
+    ]
+  },
+  "signature": "vqhMQO6Gev5i8ANpv+VVV/JS88kB/W3u9c/jmfHDW0o0xGTNI70vn9a/1KV3FCprrLV8buLWToYF9qA8yQY/AA=="
+}
