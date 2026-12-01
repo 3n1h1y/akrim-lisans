@@ -1,9 +1,15 @@
 {
   "payload": {
     "type": "revocation",
-    "seq": 1796049574,
-    "issued_on": "2026-11-30 17:39",
-    "revoked": []
+    "seq": 1796129543,
+    "issued_on": "2026-12-01 15:52",
+    "revoked": [
+      {
+        "license_id": "995F6E4B0BCF7EFE",
+        "product": "AKRIM_EVRAK",
+        "date": "2026-12-01"
+      }
+    ]
   },
-  "signature": "ZL4uj9/gf8m54yrssqM0Dt2hbmC7XfEi4PyzjkKaefefjJR0fzs+33irXLPB5z5FXodEvujWUDMZAWzZ1NlnDQ=="
+  "signature": "SLyu00nFgJZl6B3G8vAJdlo5PCFJ2TqTOOtXR8yoU1e728x+H8pYJyL1h9y18NNTWk5zclMgxNW1gXKJHB9/CQ=="
 }
